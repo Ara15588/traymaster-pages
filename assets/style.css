@@ -245,10 +245,12 @@ th { color: var(--muted); font-weight: 600; white-space: nowrap; }
 
 .status-live { background: #dcf3e4; color: #17603a; }
 .status-soon { background: #fdf0d6; color: #7a5208; }
+.status-planned { background: #e6e9f2; color: #3c4663; }
 
 @media (prefers-color-scheme: dark) {
   .status-live { background: #173a28; color: #8fe0b0; }
   .status-soon { background: #3d2f12; color: #f5cf7c; }
+  .status-planned { background: #262c3d; color: #b8c2df; }
 }
 
 .roadmap-extra { color: var(--muted); font-size: 0.95rem; }
